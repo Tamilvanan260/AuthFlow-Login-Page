@@ -76,7 +76,7 @@ function Login() {
 
 
 
-        var logindetails = axios.post("http://localhost:5002/login", { "useremail": useremail.trim(), "password": pass })
+        var logindetails = axios.post("/api/login", { "useremail": useremail.trim(), "password": pass })
 
         logindetails
             .then(function (res) {
